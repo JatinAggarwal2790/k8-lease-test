@@ -1,0 +1,9 @@
+leasevenv/
+run.log
+README.md
+__pycache__/
+*.pyc
+.env
+.ipynb_checkpoints/
+.DS_Store
+.vscode/
